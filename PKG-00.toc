@@ -1,0 +1,1361 @@
+('C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\build\\Computer '
+ 'AI Checker\\Computer AI Checker.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\build\\Computer '
+   'AI Checker\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\build\\Computer '
+   'AI Checker\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\build\\Computer '
+   'AI Checker\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\build\\Computer '
+   'AI Checker\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\build\\Computer '
+   'AI Checker\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\build\\Computer '
+   'AI Checker\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pywintypes',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks\\pyi_rth_pywintypes.py',
+   'PYSOURCE'),
+  ('pyi_rth_pythoncom',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks\\pyi_rth_pythoncom.py',
+   'PYSOURCE'),
+  ('pyi_rth_pyside6',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyside6.py',
+   'PYSOURCE'),
+  ('app',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\app.py',
+   'PYSOURCE'),
+  ('PySide6\\Qt63DAnimation.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DAnimation.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DCore.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DCore.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DExtras.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DExtras.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DInput.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DInput.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DLogic.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DLogic.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DQuick.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DQuick.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DQuickAnimation.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DQuickAnimation.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DQuickExtras.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DQuickExtras.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DQuickInput.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DQuickInput.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DQuickLogic.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DQuickLogic.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DQuickRender.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DQuickRender.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DQuickScene2D.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DQuickScene2D.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DQuickScene3D.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DQuickScene3D.dll',
+   'BINARY'),
+  ('PySide6\\Qt63DRender.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt63DRender.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Bluetooth.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Bluetooth.dll',
+   'BINARY'),
+  ('PySide6\\Qt6CanvasPainter.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6CanvasPainter.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Charts.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Charts.dll',
+   'BINARY'),
+  ('PySide6\\Qt6ChartsQml.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6ChartsQml.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Concurrent.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Concurrent.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Core.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Core.dll',
+   'BINARY'),
+  ('PySide6\\Qt6DBus.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6DBus.dll',
+   'BINARY'),
+  ('PySide6\\Qt6DataVisualization.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6DataVisualization.dll',
+   'BINARY'),
+  ('PySide6\\Qt6DataVisualizationQml.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6DataVisualizationQml.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Designer.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Designer.dll',
+   'BINARY'),
+  ('PySide6\\Qt6DesignerComponents.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6DesignerComponents.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Graphs.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Graphs.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Graphs2DImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Graphs2DImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6GraphsWidgets.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6GraphsWidgets.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Gui.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Gui.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Help.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Help.dll',
+   'BINARY'),
+  ('PySide6\\Qt6HttpServer.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6HttpServer.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LabsAnimation.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LabsAnimation.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LabsFolderListModel.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LabsFolderListModel.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LabsPlatform.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LabsPlatform.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LabsQmlModels.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LabsQmlModels.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LabsSettings.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LabsSettings.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LabsSharedImage.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LabsSharedImage.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LabsStyleKit.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LabsStyleKit.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LabsStyleKitImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LabsStyleKitImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LabsSynchronizer.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LabsSynchronizer.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LabsWavefrontMesh.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LabsWavefrontMesh.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Location.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Location.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Lottie.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Lottie.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LottieVectorImageGenerator.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LottieVectorImageGenerator.dll',
+   'BINARY'),
+  ('PySide6\\Qt6LottieVectorImageHelpers.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6LottieVectorImageHelpers.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Multimedia.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Multimedia.dll',
+   'BINARY'),
+  ('PySide6\\Qt6MultimediaQuick.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6MultimediaQuick.dll',
+   'BINARY'),
+  ('PySide6\\Qt6MultimediaWidgets.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6MultimediaWidgets.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Network.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Network.dll',
+   'BINARY'),
+  ('PySide6\\Qt6NetworkAuth.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6NetworkAuth.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Nfc.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Nfc.dll',
+   'BINARY'),
+  ('PySide6\\Qt6OpenGL.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6OpenGL.dll',
+   'BINARY'),
+  ('PySide6\\Qt6OpenGLWidgets.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6OpenGLWidgets.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Pdf.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Pdf.dll',
+   'BINARY'),
+  ('PySide6\\Qt6PdfQuick.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6PdfQuick.dll',
+   'BINARY'),
+  ('PySide6\\Qt6PdfWidgets.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6PdfWidgets.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Positioning.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Positioning.dll',
+   'BINARY'),
+  ('PySide6\\Qt6PositioningQuick.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6PositioningQuick.dll',
+   'BINARY'),
+  ('PySide6\\Qt6PrintSupport.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6PrintSupport.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Qml.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Qml.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlCompiler.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlCompiler.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlCore.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlCore.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlDesignSupport.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlDesignSupport.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlLocalStorage.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlLocalStorage.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlMeta.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlMeta.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlModels.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlModels.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlNetwork.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlNetwork.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlWorkerScript.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlWorkerScript.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QmlXmlListModel.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QmlXmlListModel.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3D.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3D.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DAssetImport.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DAssetImport.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DAssetUtils.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DAssetUtils.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DEffects.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DEffects.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DGlslParser.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DGlslParser.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DHelpers.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DHelpers.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DHelpersImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DHelpersImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DIblBaker.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DIblBaker.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DParticleEffects.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DParticleEffects.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DParticles.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DParticles.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DPhysics.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DPhysics.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DPhysicsHelpers.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DPhysicsHelpers.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DRuntimeRender.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DRuntimeRender.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DSpatialAudio.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DSpatialAudio.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DUtils.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DUtils.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Quick3DXr.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Quick3DXr.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2Basic.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2Basic.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2BasicStyleImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2BasicStyleImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2FluentWinUI3.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2FluentWinUI3.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2FluentWinUI3StyleImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2FluentWinUI3StyleImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2Fusion.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2Fusion.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2FusionStyleImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2FusionStyleImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2Imagine.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2Imagine.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2ImagineStyleImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2ImagineStyleImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2Impl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2Impl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2Material.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2Material.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2MaterialStyleImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2MaterialStyleImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2Native.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2Native.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2Universal.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2Universal.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2UniversalStyleImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2UniversalStyleImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2Windows.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2Windows.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickControls2WindowsStyleImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickControls2WindowsStyleImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickDialogs2.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickDialogs2.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickDialogs2QuickImpl.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickDialogs2QuickImpl.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickDialogs2Utils.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickDialogs2Utils.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickEffects.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickEffects.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickLayouts.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickLayouts.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickNativeStyle.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickNativeStyle.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickParticles.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickParticles.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickShapes.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickShapes.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickShapesDesignHelpers.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickShapesDesignHelpers.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickTemplates2.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickTemplates2.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickTest.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickTest.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickTimeline.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickTimeline.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickTimelineBlendTrees.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickTimelineBlendTrees.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickVectorImage.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickVectorImage.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickVectorImageGenerator.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickVectorImageGenerator.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickVectorImageHelpers.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickVectorImageHelpers.dll',
+   'BINARY'),
+  ('PySide6\\Qt6QuickWidgets.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6QuickWidgets.dll',
+   'BINARY'),
+  ('PySide6\\Qt6RemoteObjects.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6RemoteObjects.dll',
+   'BINARY'),
+  ('PySide6\\Qt6RemoteObjectsQml.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6RemoteObjectsQml.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Scxml.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Scxml.dll',
+   'BINARY'),
+  ('PySide6\\Qt6ScxmlQml.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6ScxmlQml.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Sensors.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Sensors.dll',
+   'BINARY'),
+  ('PySide6\\Qt6SensorsQuick.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6SensorsQuick.dll',
+   'BINARY'),
+  ('PySide6\\Qt6SerialBus.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6SerialBus.dll',
+   'BINARY'),
+  ('PySide6\\Qt6SerialPort.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6SerialPort.dll',
+   'BINARY'),
+  ('PySide6\\Qt6ShaderTools.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6ShaderTools.dll',
+   'BINARY'),
+  ('PySide6\\Qt6SpatialAudio.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6SpatialAudio.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Sql.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Sql.dll',
+   'BINARY'),
+  ('PySide6\\Qt6StateMachine.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6StateMachine.dll',
+   'BINARY'),
+  ('PySide6\\Qt6StateMachineQml.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6StateMachineQml.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Svg.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Svg.dll',
+   'BINARY'),
+  ('PySide6\\Qt6SvgWidgets.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6SvgWidgets.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Test.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Test.dll',
+   'BINARY'),
+  ('PySide6\\Qt6TextToSpeech.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6TextToSpeech.dll',
+   'BINARY'),
+  ('PySide6\\Qt6UiTools.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6UiTools.dll',
+   'BINARY'),
+  ('PySide6\\Qt6VirtualKeyboard.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6VirtualKeyboard.dll',
+   'BINARY'),
+  ('PySide6\\Qt6VirtualKeyboardQml.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6VirtualKeyboardQml.dll',
+   'BINARY'),
+  ('PySide6\\Qt6VirtualKeyboardSettings.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6VirtualKeyboardSettings.dll',
+   'BINARY'),
+  ('PySide6\\Qt6WebChannel.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6WebChannel.dll',
+   'BINARY'),
+  ('PySide6\\Qt6WebChannelQuick.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6WebChannelQuick.dll',
+   'BINARY'),
+  ('PySide6\\Qt6WebEngineCore.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6WebEngineCore.dll',
+   'BINARY'),
+  ('PySide6\\Qt6WebEngineQuick.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6WebEngineQuick.dll',
+   'BINARY'),
+  ('PySide6\\Qt6WebEngineQuickDelegatesQml.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6WebEngineQuickDelegatesQml.dll',
+   'BINARY'),
+  ('PySide6\\Qt6WebEngineWidgets.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6WebEngineWidgets.dll',
+   'BINARY'),
+  ('PySide6\\Qt6WebSockets.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6WebSockets.dll',
+   'BINARY'),
+  ('PySide6\\Qt6WebView.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6WebView.dll',
+   'BINARY'),
+  ('PySide6\\Qt6WebViewQuick.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6WebViewQuick.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Widgets.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Widgets.dll',
+   'BINARY'),
+  ('PySide6\\Qt6Xml.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\Qt6Xml.dll',
+   'BINARY'),
+  ('PySide6\\avcodec-63.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\avcodec-63.dll',
+   'BINARY'),
+  ('PySide6\\avformat-63.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\avformat-63.dll',
+   'BINARY'),
+  ('PySide6\\avutil-61.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\avutil-61.dll',
+   'BINARY'),
+  ('PySide6\\concrt140.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\concrt140.dll',
+   'BINARY'),
+  ('PySide6\\msvcp140.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\msvcp140.dll',
+   'BINARY'),
+  ('PySide6\\msvcp140_1.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\msvcp140_1.dll',
+   'BINARY'),
+  ('PySide6\\msvcp140_2.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\msvcp140_2.dll',
+   'BINARY'),
+  ('PySide6\\msvcp140_codecvt_ids.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\msvcp140_codecvt_ids.dll',
+   'BINARY'),
+  ('PySide6\\opengl32sw.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\opengl32sw.dll',
+   'BINARY'),
+  ('PySide6\\pyside6.abi3.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\pyside6.abi3.dll',
+   'BINARY'),
+  ('PySide6\\pyside6qml.abi3.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\pyside6qml.abi3.dll',
+   'BINARY'),
+  ('PySide6\\swresample-7.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\swresample-7.dll',
+   'BINARY'),
+  ('PySide6\\swscale-10.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\swscale-10.dll',
+   'BINARY'),
+  ('PySide6\\vcamp140.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\vcamp140.dll',
+   'BINARY'),
+  ('PySide6\\vccorlib140.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\vccorlib140.dll',
+   'BINARY'),
+  ('PySide6\\vcomp140.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\vcomp140.dll',
+   'BINARY'),
+  ('PySide6\\vcruntime140.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\vcruntime140.dll',
+   'BINARY'),
+  ('PySide6\\vcruntime140_1.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\vcruntime140_1.dll',
+   'BINARY'),
+  ('python311.dll',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\python311.dll',
+   'BINARY'),
+  ('pywin32_system32\\pywintypes311.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\pywin32_system32\\pywintypes311.dll',
+   'BINARY'),
+  ('pywin32_system32\\pythoncom311.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\pywin32_system32\\pythoncom311.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\networkinformation\\qnetworklistmanager.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\networkinformation\\qnetworklistmanager.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\tls\\qcertonlybackend.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\tls\\qcertonlybackend.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\tls\\qopensslbackend.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\tls\\qopensslbackend.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\tls\\qschannelbackend.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\tls\\qschannelbackend.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\styles\\qmodernwindowsstyle.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\styles\\qmodernwindowsstyle.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qoffscreen.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qoffscreen.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qtiff.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qtiff.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qpdf.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qpdf.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qdirect2d.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qdirect2d.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qicns.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qicns.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qsvg.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qsvg.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforminputcontexts\\qtvirtualkeyboardplugin.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforminputcontexts\\qtvirtualkeyboardplugin.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\iconengines\\qsvgicon.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\iconengines\\qsvgicon.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qgif.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qgif.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\generic\\qtuiotouchplugin.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\generic\\qtuiotouchplugin.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qwbmp.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qwbmp.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qjpeg.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qjpeg.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qtga.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qtga.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qwindows.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qwindows.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qico.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qico.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\platforms\\qminimal.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\platforms\\qminimal.dll',
+   'BINARY'),
+  ('PySide6\\plugins\\imageformats\\qwebp.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\plugins\\imageformats\\qwebp.dll',
+   'BINARY'),
+  ('_decimal.pyd',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_decimal.pyd',
+   'EXTENSION'),
+  ('_hashlib.pyd',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_hashlib.pyd',
+   'EXTENSION'),
+  ('_lzma.pyd',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_lzma.pyd',
+   'EXTENSION'),
+  ('_bz2.pyd',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_bz2.pyd',
+   'EXTENSION'),
+  ('unicodedata.pyd',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\unicodedata.pyd',
+   'EXTENSION'),
+  ('select.pyd',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd',
+   'EXTENSION'),
+  ('_socket.pyd',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_socket.pyd',
+   'EXTENSION'),
+  ('_ctypes.pyd',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_ctypes.pyd',
+   'EXTENSION'),
+  ('win32\\_win32sysloader.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\win32\\_win32sysloader.pyd',
+   'EXTENSION'),
+  ('win32\\win32api.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\win32\\win32api.pyd',
+   'EXTENSION'),
+  ('pythonwin\\win32ui.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\pythonwin\\win32ui.pyd',
+   'EXTENSION'),
+  ('win32\\win32event.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\win32\\win32event.pyd',
+   'EXTENSION'),
+  ('win32\\win32trace.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\win32\\win32trace.pyd',
+   'EXTENSION'),
+  ('psutil\\_psutil_windows.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\psutil\\_psutil_windows.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtNetwork.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\QtNetwork.pyd',
+   'EXTENSION'),
+  ('shiboken6\\Shiboken.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\shiboken6\\Shiboken.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtSvg.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\QtSvg.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtWidgets.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\QtWidgets.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtGui.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\QtGui.pyd',
+   'EXTENSION'),
+  ('PySide6\\QtCore.pyd',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\QtCore.pyd',
+   'EXTENSION'),
+  ('shiboken6\\shiboken6.abi3.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\shiboken6\\shiboken6.abi3.dll',
+   'BINARY'),
+  ('python3.dll',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\python3.dll',
+   'BINARY'),
+  ('VCRUNTIME140.dll',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('VCRUNTIME140_1.dll',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('shiboken6\\MSVCP140.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\shiboken6\\MSVCP140.dll',
+   'BINARY'),
+  ('libcrypto-3.dll',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\libcrypto-3.dll',
+   'BINARY'),
+  ('libffi-8.dll',
+   'C:\\Users\\KAB\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\libffi-8.dll',
+   'BINARY'),
+  ('shiboken6\\VCRUNTIME140.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\shiboken6\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('shiboken6\\VCRUNTIME140_1.dll',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\shiboken6\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('assets\\ai_chip.svg',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\assets\\ai_chip.svg',
+   'DATA'),
+  ('assets\\app.qss',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\assets\\app.qss',
+   'DATA'),
+  ('assets\\app_icon.ico',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\assets\\app_icon.ico',
+   'DATA'),
+  ('assets\\app_icon.svg',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\assets\\app_icon.svg',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_lg.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_lg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_tr.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_tr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_sk.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_sk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_lg.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_lg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_zh_CN.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_zh_CN.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_he.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_he.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_fi.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_fi.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_nl.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_nl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_zh_TW.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_zh_TW.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ca.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ca.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ka.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ka.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_pl.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_pl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_uk.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_uk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_tr.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_tr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_kk.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_kk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_pt_BR.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_pt_BR.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_he.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_he.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_hu.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_hu.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_zh_TW.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_zh_TW.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_hu.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_hu.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_gl.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_gl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_it.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_it.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_uk.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_uk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_gl.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_gl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_es.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_es.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_sl.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_sl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_gd.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_gd.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ja.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ja.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_sv.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_sv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_lv.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_lv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_sk.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_sk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ar.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ar.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_tr.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_tr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_fa.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_fa.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ka.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ka.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_cs.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_cs.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_da.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_da.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_sl.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_sl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_sk.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_sk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_it.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_it.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_bg.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_bg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_fa.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_fa.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_fr.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_fr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_lv.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_lv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ka.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ka.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_nl.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_nl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_de.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_de.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_it.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_it.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_fi.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_fi.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ru.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ru.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_gd.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_gd.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_cs.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_cs.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_pt_BR.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_pt_BR.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_da.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_da.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ca.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ca.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_de.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_de.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_en.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_en.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ru.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ru.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_sv.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_sv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_kk.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_kk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_nn.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_nn.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_es.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_es.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_cs.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_cs.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_kk.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_kk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_da.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_da.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_nl.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_nl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_sv.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_sv.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_pl.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_pl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ja.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ja.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ko.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ko.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_hr.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_hr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_bg.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_bg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_en.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_en.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_bg.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_bg.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_zh_TW.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_zh_TW.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_nn.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_nn.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_fr.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_fr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_de.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_de.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_es.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_es.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ca.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ca.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_nn.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_nn.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_zh_CN.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_zh_CN.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_pl.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_pl.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_zh_CN.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_zh_CN.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_uk.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_uk.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_ar.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_ar.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_fr.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_fr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_en.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_en.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ko.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ko.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_lt.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_lt.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_pt_BR.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_pt_BR.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ko.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ko.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_pt_PT.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_pt_PT.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ru.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ru.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_ja.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_ja.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_help_hr.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_help_hr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_hr.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_hr.qm',
+   'DATA'),
+  ('PySide6\\translations\\qt_hu.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qt_hu.qm',
+   'DATA'),
+  ('PySide6\\translations\\qtbase_ar.qm',
+   'C:\\Users\\KAB\\Documents\\Default Project\\Computer AI Checker '
+   'v1.0\\.venv\\Lib\\site-packages\\PySide6\\translations\\qtbase_ar.qm',
+   'DATA'),
+  ('base_library.zip',
+   'C:\\Users\\KAB\\Documents\\ComputerAiChecker_GitHub_Upload\\build\\Computer '
+   'AI Checker\\base_library.zip',
+   'DATA')],
+ 'python311.dll',
+ False,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
